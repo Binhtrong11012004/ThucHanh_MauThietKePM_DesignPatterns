@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Design_Patterns\\T6_Bridge\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|e:\\design_patterns\\t6_bridge\\bai2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|solutionrelative:bai2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|e:\\design_patterns\\t6_bridge\\bai2\\showroomprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|solutionrelative:bai2\\showroomprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|e:\\design_patterns\\t6_bridge\\bai2\\onlineprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|solutionrelative:bai2\\onlineprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|e:\\design_patterns\\t6_bridge\\bai2\\iprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|solutionrelative:bai2\\iprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|e:\\design_patterns\\t6_bridge\\bai2\\dvd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|solutionrelative:bai2\\dvd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|e:\\design_patterns\\t6_bridge\\bai2\\electronicgoods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|solutionrelative:bai2\\electronicgoods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|e:\\design_patterns\\t6_bridge\\bai2\\television.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ECA4AE2-A57F-41C8-A63B-F3352E9B2C78}|bai2\\bai2.csproj|solutionrelative:bai2\\television.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShowroomPrice.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T6_Bridge\\bai2\\ShowroomPrice.cs",
+              "RelativeDocumentMoniker": "bai2\\ShowroomPrice.cs",
+              "ToolTip": "E:\\Design_Patterns\\T6_Bridge\\bai2\\ShowroomPrice.cs",
+              "RelativeToolTip": "bai2\\ShowroomPrice.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T07:31:12.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OnlinePrice.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T6_Bridge\\bai2\\OnlinePrice.cs",
+              "RelativeDocumentMoniker": "bai2\\OnlinePrice.cs",
+              "ToolTip": "E:\\Design_Patterns\\T6_Bridge\\bai2\\OnlinePrice.cs",
+              "RelativeToolTip": "bai2\\OnlinePrice.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T07:30:30.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T6_Bridge\\bai2\\Program.cs",
+              "RelativeDocumentMoniker": "bai2\\Program.cs",
+              "ToolTip": "E:\\Design_Patterns\\T6_Bridge\\bai2\\Program.cs",
+              "RelativeToolTip": "bai2\\Program.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAACwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T07:24:21.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPrice.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T6_Bridge\\bai2\\IPrice.cs",
+              "RelativeDocumentMoniker": "bai2\\IPrice.cs",
+              "ToolTip": "E:\\Design_Patterns\\T6_Bridge\\bai2\\IPrice.cs",
+              "RelativeToolTip": "bai2\\IPrice.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T07:30:08.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DVD.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T6_Bridge\\bai2\\DVD.cs",
+              "RelativeDocumentMoniker": "bai2\\DVD.cs",
+              "ToolTip": "E:\\Design_Patterns\\T6_Bridge\\bai2\\DVD.cs",
+              "RelativeToolTip": "bai2\\DVD.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T07:29:08.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Television.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T6_Bridge\\bai2\\Television.cs",
+              "RelativeDocumentMoniker": "bai2\\Television.cs",
+              "ToolTip": "E:\\Design_Patterns\\T6_Bridge\\bai2\\Television.cs",
+              "RelativeToolTip": "bai2\\Television.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T07:28:13.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ElectronicGoods.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T6_Bridge\\bai2\\ElectronicGoods.cs",
+              "RelativeDocumentMoniker": "bai2\\ElectronicGoods.cs",
+              "ToolTip": "E:\\Design_Patterns\\T6_Bridge\\bai2\\ElectronicGoods.cs",
+              "RelativeToolTip": "bai2\\ElectronicGoods.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-24T07:26:11.911Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

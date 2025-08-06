@@ -1,0 +1,235 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|d:\\design_patterns\\thuchanh\\t4_decorator\\bai2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|solutionrelative:bai2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\milkdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|solutionrelative:bai2\\milkdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\sugardecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|solutionrelative:bai2\\sugardecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\saltdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|solutionrelative:bai2\\saltdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\coffeedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|solutionrelative:bai2\\coffeedecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\coffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|solutionrelative:bai2\\coffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\icoffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DD39A173-C30C-4324-B101-1A8D55099342}|bai2\\bai2.csproj|solutionrelative:bai2\\icoffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\abstracthome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|solutionrelative:bai1\\abstracthome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\abstractdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|solutionrelative:bai1\\abstractdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\paintdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|solutionrelative:bai1\\paintdecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\concretehome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|solutionrelative:bai1\\concretehome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\floordecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|solutionrelative:bai1\\floordecorator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2518FCC9-2B07-43BD-86D2-E9D78ADC6E72}|bai1\\bai1.csproj|solutionrelative:bai1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICoffee.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\ICoffee.cs",
+              "RelativeDocumentMoniker": "bai2\\ICoffee.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\ICoffee.cs",
+              "RelativeToolTip": "bai2\\ICoffee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T03:34:44.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AbstractHome.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\AbstractHome.cs",
+              "RelativeDocumentMoniker": "bai1\\AbstractHome.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\AbstractHome.cs",
+              "RelativeToolTip": "bai1\\AbstractHome.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T01:29:15.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Coffee.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\Coffee.cs",
+              "RelativeDocumentMoniker": "bai2\\Coffee.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\Coffee.cs",
+              "RelativeToolTip": "bai2\\Coffee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T04:29:48.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MilkDecorator.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\MilkDecorator.cs",
+              "RelativeDocumentMoniker": "bai2\\MilkDecorator.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\MilkDecorator.cs",
+              "RelativeToolTip": "bai2\\MilkDecorator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T03:39:52.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CoffeeDecorator.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\CoffeeDecorator.cs",
+              "RelativeDocumentMoniker": "bai2\\CoffeeDecorator.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\CoffeeDecorator.cs",
+              "RelativeToolTip": "bai2\\CoffeeDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T03:37:22.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SaltDecorator.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\SaltDecorator.cs",
+              "RelativeDocumentMoniker": "bai2\\SaltDecorator.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\SaltDecorator.cs",
+              "RelativeToolTip": "bai2\\SaltDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T06:09:32.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SugarDecorator.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\SugarDecorator.cs",
+              "RelativeDocumentMoniker": "bai2\\SugarDecorator.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\SugarDecorator.cs",
+              "RelativeToolTip": "bai2\\SugarDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T03:43:02.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\Program.cs",
+              "RelativeDocumentMoniker": "bai2\\Program.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai2\\Program.cs",
+              "RelativeToolTip": "bai2\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwB0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-01T03:33:48.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AbstractDecorator.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\AbstractDecorator.cs",
+              "RelativeDocumentMoniker": "bai1\\AbstractDecorator.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\AbstractDecorator.cs",
+              "RelativeToolTip": "bai1\\AbstractDecorator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T01:30:11.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PaintDecorator.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\PaintDecorator.cs",
+              "RelativeDocumentMoniker": "bai1\\PaintDecorator.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\PaintDecorator.cs",
+              "RelativeToolTip": "bai1\\PaintDecorator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T01:31:08.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FloorDecorator.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\FloorDecorator.cs",
+              "RelativeDocumentMoniker": "bai1\\FloorDecorator.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\FloorDecorator.cs",
+              "RelativeToolTip": "bai1\\FloorDecorator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T01:30:36.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConcreteHome.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\ConcreteHome.cs",
+              "RelativeDocumentMoniker": "bai1\\ConcreteHome.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\ConcreteHome.cs",
+              "RelativeToolTip": "bai1\\ConcreteHome.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T01:29:42.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\Program.cs",
+              "RelativeDocumentMoniker": "bai1\\Program.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T4_Decorator\\bai1\\Program.cs",
+              "RelativeToolTip": "bai1\\Program.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAgwDQAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-15T01:27:54.116Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

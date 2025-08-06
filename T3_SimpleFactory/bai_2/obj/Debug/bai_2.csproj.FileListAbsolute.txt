@@ -1,0 +1,14 @@
+E:\Design_Patterns\T3_SimpleFactory\bai_2\bin\Debug\bai_2.exe.config
+E:\Design_Patterns\T3_SimpleFactory\bai_2\bin\Debug\bai_2.exe
+E:\Design_Patterns\T3_SimpleFactory\bai_2\bin\Debug\bai_2.pdb
+E:\Design_Patterns\T3_SimpleFactory\bai_2\obj\Debug\bai_2.csproj.AssemblyReference.cache
+E:\Design_Patterns\T3_SimpleFactory\bai_2\obj\Debug\bai_2.csproj.CoreCompileInputs.cache
+E:\Design_Patterns\T3_SimpleFactory\bai_2\obj\Debug\bai_2.exe
+E:\Design_Patterns\T3_SimpleFactory\bai_2\obj\Debug\bai_2.pdb
+D:\Design_Patterns\ThucHanh\T3_SimpleFactory\bai_2\bin\Debug\bai_2.exe.config
+D:\Design_Patterns\ThucHanh\T3_SimpleFactory\bai_2\bin\Debug\bai_2.exe
+D:\Design_Patterns\ThucHanh\T3_SimpleFactory\bai_2\bin\Debug\bai_2.pdb
+D:\Design_Patterns\ThucHanh\T3_SimpleFactory\bai_2\obj\Debug\bai_2.csproj.AssemblyReference.cache
+D:\Design_Patterns\ThucHanh\T3_SimpleFactory\bai_2\obj\Debug\bai_2.csproj.CoreCompileInputs.cache
+D:\Design_Patterns\ThucHanh\T3_SimpleFactory\bai_2\obj\Debug\bai_2.exe
+D:\Design_Patterns\ThucHanh\T3_SimpleFactory\bai_2\obj\Debug\bai_2.pdb

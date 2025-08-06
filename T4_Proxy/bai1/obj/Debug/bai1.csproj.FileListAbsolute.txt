@@ -1,0 +1,7 @@
+E:\Design_Patterns\T4_Proxy\bai1\bin\Debug\bai1.exe.config
+E:\Design_Patterns\T4_Proxy\bai1\bin\Debug\bai1.exe
+E:\Design_Patterns\T4_Proxy\bai1\bin\Debug\bai1.pdb
+E:\Design_Patterns\T4_Proxy\bai1\obj\Debug\bai1.csproj.AssemblyReference.cache
+E:\Design_Patterns\T4_Proxy\bai1\obj\Debug\bai1.csproj.CoreCompileInputs.cache
+E:\Design_Patterns\T4_Proxy\bai1\obj\Debug\bai1.exe
+E:\Design_Patterns\T4_Proxy\bai1\obj\Debug\bai1.pdb

@@ -1,0 +1,288 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\wilddog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|solutionrelative:bai_2\\wilddog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\wildtiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|solutionrelative:bai_2\\wildtiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\ianimalfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|solutionrelative:bai_2\\ianimalfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\idog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|solutionrelative:bai_2\\idog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\petanimalfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|solutionrelative:bai_2\\petanimalfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\t3_simplefactory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|solutionrelative:t3_simplefactory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\t3_simplefactory\\tiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|solutionrelative:t3_simplefactory\\tiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\t3_simplefactory\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|solutionrelative:t3_simplefactory\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\t3_simplefactory\\simplefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|solutionrelative:t3_simplefactory\\simplefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\t3_simplefactory\\isimplefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|solutionrelative:t3_simplefactory\\isimplefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\t3_simplefactory\\ianimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA511220-F914-441F-BDDB-5211389C5EF7}|T3_SimpleFactory\\bai_1.csproj|solutionrelative:t3_simplefactory\\ianimal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|d:\\design_patterns\\thuchanh\\t3_simplefactory\\bai_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|solutionrelative:bai_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\wildanimalfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|solutionrelative:bai_2\\wildanimalfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\pettiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|solutionrelative:bai_2\\pettiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\petdog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|solutionrelative:bai_2\\petdog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\itiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{478BE846-870E-48F6-B736-8EE85E9A5A19}|bai_2\\bai_2.csproj|solutionrelative:bai_2\\itiger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SimpleFactory.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\SimpleFactory.cs",
+              "RelativeDocumentMoniker": "T3_SimpleFactory\\SimpleFactory.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\SimpleFactory.cs",
+              "RelativeToolTip": "T3_SimpleFactory\\SimpleFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:05:14.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\Dog.cs",
+              "RelativeDocumentMoniker": "T3_SimpleFactory\\Dog.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\Dog.cs",
+              "RelativeToolTip": "T3_SimpleFactory\\Dog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T02:50:56.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Tiger.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\Tiger.cs",
+              "RelativeDocumentMoniker": "T3_SimpleFactory\\Tiger.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\Tiger.cs",
+              "RelativeToolTip": "T3_SimpleFactory\\Tiger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T02:52:49.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\Program.cs",
+              "RelativeDocumentMoniker": "T3_SimpleFactory\\Program.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\Program.cs",
+              "RelativeToolTip": "T3_SimpleFactory\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T02:49:13.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PetAnimalFactory.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\PetAnimalFactory.cs",
+              "RelativeDocumentMoniker": "bai_2\\PetAnimalFactory.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\PetAnimalFactory.cs",
+              "RelativeToolTip": "bai_2\\PetAnimalFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:17:46.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IDog.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\IDog.cs",
+              "RelativeDocumentMoniker": "bai_2\\IDog.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\IDog.cs",
+              "RelativeToolTip": "bai_2\\IDog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:13:40.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IAnimalFactory.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\IAnimalFactory.cs",
+              "RelativeDocumentMoniker": "bai_2\\IAnimalFactory.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\IAnimalFactory.cs",
+              "RelativeToolTip": "bai_2\\IAnimalFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:13:17.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WildTiger.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\WildTiger.cs",
+              "RelativeDocumentMoniker": "bai_2\\WildTiger.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\WildTiger.cs",
+              "RelativeToolTip": "bai_2\\WildTiger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:14:52.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WildDog.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\WildDog.cs",
+              "RelativeDocumentMoniker": "bai_2\\WildDog.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\WildDog.cs",
+              "RelativeToolTip": "bai_2\\WildDog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:14:26.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ISimpleFactory.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\ISimpleFactory.cs",
+              "RelativeDocumentMoniker": "T3_SimpleFactory\\ISimpleFactory.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\ISimpleFactory.cs",
+              "RelativeToolTip": "T3_SimpleFactory\\ISimpleFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:04:15.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAnimal.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\IAnimal.cs",
+              "RelativeDocumentMoniker": "T3_SimpleFactory\\IAnimal.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\T3_SimpleFactory\\IAnimal.cs",
+              "RelativeToolTip": "T3_SimpleFactory\\IAnimal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:01:03.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\Program.cs",
+              "RelativeDocumentMoniker": "bai_2\\Program.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\Program.cs",
+              "RelativeToolTip": "bai_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:12:56.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PetDog.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\PetDog.cs",
+              "RelativeDocumentMoniker": "bai_2\\PetDog.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\PetDog.cs",
+              "RelativeToolTip": "bai_2\\PetDog.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:15:26.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ITiger.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\ITiger.cs",
+              "RelativeDocumentMoniker": "bai_2\\ITiger.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\ITiger.cs",
+              "RelativeToolTip": "bai_2\\ITiger.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:14:02.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PetTiger.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\PetTiger.cs",
+              "RelativeDocumentMoniker": "bai_2\\PetTiger.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\PetTiger.cs",
+              "RelativeToolTip": "bai_2\\PetTiger.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:16:04.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WildAnimalFactory.cs",
+              "DocumentMoniker": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\WildAnimalFactory.cs",
+              "RelativeDocumentMoniker": "bai_2\\WildAnimalFactory.cs",
+              "ToolTip": "D:\\Design_Patterns\\ThucHanh\\T3_SimpleFactory\\bai_2\\WildAnimalFactory.cs",
+              "RelativeToolTip": "bai_2\\WildAnimalFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-09T03:17:08.596Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

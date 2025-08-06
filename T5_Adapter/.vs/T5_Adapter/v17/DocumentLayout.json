@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Design_Patterns\\T5_Adapter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|e:\\design_patterns\\t5_adapter\\bai1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|solutionrelative:bai1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|e:\\design_patterns\\t5_adapter\\bai1\\rectangleadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|solutionrelative:bai1\\rectangleadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|e:\\design_patterns\\t5_adapter\\bai1\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|solutionrelative:bai1\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|e:\\design_patterns\\t5_adapter\\bai1\\itriangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|solutionrelative:bai1\\itriangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|e:\\design_patterns\\t5_adapter\\bai1\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|solutionrelative:bai1\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|e:\\design_patterns\\t5_adapter\\bai1\\irectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77C54754-3BB1-4153-A767-D4FB4AAA5989}|bai1\\bai1.csproj|solutionrelative:bai1\\irectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RectangleAdapter.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T5_Adapter\\bai1\\RectangleAdapter.cs",
+              "RelativeDocumentMoniker": "bai1\\RectangleAdapter.cs",
+              "ToolTip": "E:\\Design_Patterns\\T5_Adapter\\bai1\\RectangleAdapter.cs",
+              "RelativeToolTip": "bai1\\RectangleAdapter.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-23T15:52:30.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Triangle.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T5_Adapter\\bai1\\Triangle.cs",
+              "RelativeDocumentMoniker": "bai1\\Triangle.cs",
+              "ToolTip": "E:\\Design_Patterns\\T5_Adapter\\bai1\\Triangle.cs",
+              "RelativeToolTip": "bai1\\Triangle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-23T15:51:35.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITriangle.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T5_Adapter\\bai1\\ITriangle.cs",
+              "RelativeDocumentMoniker": "bai1\\ITriangle.cs",
+              "ToolTip": "E:\\Design_Patterns\\T5_Adapter\\bai1\\ITriangle.cs",
+              "RelativeToolTip": "bai1\\ITriangle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-23T15:51:17.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T5_Adapter\\bai1\\Rectangle.cs",
+              "RelativeDocumentMoniker": "bai1\\Rectangle.cs",
+              "ToolTip": "E:\\Design_Patterns\\T5_Adapter\\bai1\\Rectangle.cs",
+              "RelativeToolTip": "bai1\\Rectangle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-23T15:50:45.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IRectangle.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T5_Adapter\\bai1\\IRectangle.cs",
+              "RelativeDocumentMoniker": "bai1\\IRectangle.cs",
+              "ToolTip": "E:\\Design_Patterns\\T5_Adapter\\bai1\\IRectangle.cs",
+              "RelativeToolTip": "bai1\\IRectangle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-23T15:49:46.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Design_Patterns\\T5_Adapter\\bai1\\Program.cs",
+              "RelativeDocumentMoniker": "bai1\\Program.cs",
+              "ToolTip": "E:\\Design_Patterns\\T5_Adapter\\bai1\\Program.cs",
+              "RelativeToolTip": "bai1\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-23T15:47:38.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

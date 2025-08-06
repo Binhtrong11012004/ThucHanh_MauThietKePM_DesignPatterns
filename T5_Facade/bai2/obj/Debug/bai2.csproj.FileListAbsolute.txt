@@ -1,0 +1,7 @@
+E:\Design_Patterns\T5_Facade\bai2\bin\Debug\bai2.exe.config
+E:\Design_Patterns\T5_Facade\bai2\bin\Debug\bai2.exe
+E:\Design_Patterns\T5_Facade\bai2\bin\Debug\bai2.pdb
+E:\Design_Patterns\T5_Facade\bai2\obj\Debug\bai2.csproj.AssemblyReference.cache
+E:\Design_Patterns\T5_Facade\bai2\obj\Debug\bai2.csproj.CoreCompileInputs.cache
+E:\Design_Patterns\T5_Facade\bai2\obj\Debug\bai2.exe
+E:\Design_Patterns\T5_Facade\bai2\obj\Debug\bai2.pdb

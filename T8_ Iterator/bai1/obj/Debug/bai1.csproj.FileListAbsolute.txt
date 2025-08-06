@@ -1,0 +1,7 @@
+D:\Design_Patterns\T8_ Iterator\bai1\bin\Debug\bai1.exe.config
+D:\Design_Patterns\T8_ Iterator\bai1\bin\Debug\bai1.exe
+D:\Design_Patterns\T8_ Iterator\bai1\bin\Debug\bai1.pdb
+D:\Design_Patterns\T8_ Iterator\bai1\obj\Debug\bai1.csproj.AssemblyReference.cache
+D:\Design_Patterns\T8_ Iterator\bai1\obj\Debug\bai1.csproj.CoreCompileInputs.cache
+D:\Design_Patterns\T8_ Iterator\bai1\obj\Debug\bai1.exe
+D:\Design_Patterns\T8_ Iterator\bai1\obj\Debug\bai1.pdb

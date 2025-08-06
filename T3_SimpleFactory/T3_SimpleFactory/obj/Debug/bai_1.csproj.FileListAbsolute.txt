@@ -1,0 +1,7 @@
+E:\Design_Patterns\T3_SimpleFactory\T3_SimpleFactory\bin\Debug\T3_SimpleFactory.exe.config
+E:\Design_Patterns\T3_SimpleFactory\T3_SimpleFactory\bin\Debug\T3_SimpleFactory.exe
+E:\Design_Patterns\T3_SimpleFactory\T3_SimpleFactory\bin\Debug\T3_SimpleFactory.pdb
+E:\Design_Patterns\T3_SimpleFactory\T3_SimpleFactory\obj\Debug\bai_1.csproj.AssemblyReference.cache
+E:\Design_Patterns\T3_SimpleFactory\T3_SimpleFactory\obj\Debug\bai_1.csproj.CoreCompileInputs.cache
+E:\Design_Patterns\T3_SimpleFactory\T3_SimpleFactory\obj\Debug\T3_SimpleFactory.exe
+E:\Design_Patterns\T3_SimpleFactory\T3_SimpleFactory\obj\Debug\T3_SimpleFactory.pdb
